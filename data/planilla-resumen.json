@@ -2,20 +2,20 @@
  "_meta": {
   "schema": 2,
   "fuente": "Portal de Transparencia Estándar (PTE) · rubro Personal · transparencia.gob.pe (nominal) + AIRHSP (agregado docentes)",
-  "url_fuente": "https://www.transparencia.gob.pe/personal/pte_transparencia_personal.aspx?id_entidad=10048&in_anno_consulta=2026&ch_mes_consulta=09&vc_nombre_funcionario=&vc_dni_funcionario=&ch_tipo_regimen=1&id_tema=32&Ver=&pag=1",
+  "url_fuente": "https://www.transparencia.gob.pe/personal/pte_transparencia_personal.aspx?id_entidad=10048&in_anno_consulta=2026&ch_mes_consulta=10&vc_nombre_funcionario=&vc_dni_funcionario=&ch_tipo_regimen=1&id_tema=32&Ver=&pag=1",
   "entidad": "Universidad Nacional de Ingeniería (UNI) - pliego 514 / id_entidad PTE 10048",
   "anio": 2026,
-  "mes": 9,
-  "mes_nombre": "setiembre",
-  "total": 2130,
-  "personas_distintas": 2124,
+  "mes": 10,
+  "mes_nombre": "octubre",
+  "total": 2143,
+  "personas_distintas": 2139,
   "nota_total": "total = registros (una persona puede figurar con dos cargos, p.ej. vicerrector + profesor); personas_distintas = nombres únicos",
-  "masa_mensual_total": 10653617.69,
+  "masa_mensual_total": 10731692.89,
   "total_planilla_airhsp": 3243,
   "meses_consultados": [
-   9,
    10,
-   11
+   11,
+   12
   ],
   "meses_con_datos": [
    1,
@@ -26,11 +26,12 @@
    6,
    7,
    8,
-   9
+   9,
+   10
   ],
   "meses_sin_datos": [
-   10,
-   11
+   11,
+   12
   ],
   "regimenes_consultados": [
    "CAS",
@@ -62,11 +63,20 @@
    "fuente_candidatos": "observatorio-electoral-uni/src/data/candidates.json (CEUNI, listas definitivas 2026)",
    "matches": [
     {
-     "candidateId": "c-4-3",
-     "listId": "lista-4",
-     "role": "vicerrector_investigacion",
-     "nombre": "HUAMAN PEREZ, FERNANDO",
+     "candidateId": "c-1-1",
+     "listId": "lista-1",
+     "role": "rector",
+     "nombre": "BUTLER BLACKER, JORGE GUSTAVO",
      "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
+     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
+     "total": 19701.98
+    },
+    {
+     "candidateId": "c-5-1",
+     "listId": "lista-5",
+     "role": "rector",
+     "nombre": "HUAMAN SANCHEZ, ALEJANDRO APOLINARIO",
+     "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
      "total": 15600.0
     },
@@ -89,19 +99,19 @@
      "total": 15600.0
     },
     {
-     "candidateId": "c-8-3",
+     "candidateId": "c-8-1",
      "listId": "lista-8",
-     "role": "vicerrector_investigacion",
-     "nombre": "ROSALES HUAMANI, JIMMY AURELIO",
+     "role": "rector",
+     "nombre": "RODRIGUEZ RODRIGUEZ, JUAN MARTIN",
      "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
      "total": 15600.0
     },
     {
-     "candidateId": "c-8-2",
+     "candidateId": "c-8-3",
      "listId": "lista-8",
-     "role": "vicerrector_academico",
-     "nombre": "SALINAS BASUALDO, RAFAEL ROLANDO",
+     "role": "vicerrector_investigacion",
+     "nombre": "ROSALES HUAMANI, JIMMY AURELIO",
      "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
      "total": 15600.0
@@ -116,13 +126,22 @@
      "total": 15600.0
     },
     {
-     "candidateId": "c-8-1",
-     "listId": "lista-8",
-     "role": "rector",
-     "nombre": "RODRIGUEZ RODRIGUEZ, JUAN MARTIN",
+     "candidateId": "c-4-3",
+     "listId": "lista-4",
+     "role": "vicerrector_investigacion",
+     "nombre": "HUAMAN PEREZ, FERNANDO",
      "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 15554.19
+     "total": 15409.46
+    },
+    {
+     "candidateId": "c-8-2",
+     "listId": "lista-8",
+     "role": "vicerrector_academico",
+     "nombre": "SALINAS BASUALDO, RAFAEL ROLANDO",
+     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
+     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
+     "total": 14869.82
     },
     {
      "candidateId": "c-7-1",
@@ -131,7 +150,7 @@
      "nombre": "FALCONI VASQUEZ, RODOLFO ELIAS",
      "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 13869.82
+     "total": 14469.82
     },
     {
      "candidateId": "c-3-3",
@@ -143,13 +162,13 @@
      "total": 13304.73
     },
     {
-     "candidateId": "c-5-1",
-     "listId": "lista-5",
-     "role": "rector",
-     "nombre": "HUAMAN SANCHEZ, ALEJANDRO APOLINARIO",
-     "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+     "candidateId": "c-4-2",
+     "listId": "lista-4",
+     "role": "vicerrector_academico",
+     "nombre": "CÁCERES CÁRDENAS, FÉLIX VÍCTOR",
+     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 13030.57
+     "total": 13019.82
     },
     {
      "candidateId": "c-6-2",
@@ -158,16 +177,7 @@
      "nombre": "PALMA GARCIA, MODESTO TOMAS",
      "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 12869.82
-    },
-    {
-     "candidateId": "c-5-3",
-     "listId": "lista-5",
-     "role": "vicerrector_investigacion",
-     "nombre": "LAZO JARA, ANTONIO NOLBERTO",
-     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
-     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 12369.82
+     "total": 12819.82
     },
     {
      "candidateId": "c-7-2",
@@ -176,7 +186,7 @@
      "nombre": "MOSQUERA LEIVA, LUIS ALBERTO",
      "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 11825.53
+     "total": 11749.82
     },
     {
      "candidateId": "c-9-1",
@@ -185,16 +195,7 @@
      "nombre": "ARNAO RONDAN, RAYMUNDO ILDEFONZO",
      "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 11519.82
-    },
-    {
-     "candidateId": "c-6-1",
-     "listId": "lista-6",
-     "role": "rector",
-     "nombre": "ALVA DAVILA, FORTUNATO",
-     "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
-     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 11507.82
+     "total": 10869.82
     },
     {
      "candidateId": "c-3-1",
@@ -203,67 +204,22 @@
      "nombre": "CHIRIF RIVERA, LUIS HUMBERTO",
      "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 11389.82
+     "total": 10369.82
     },
     {
-     "candidateId": "c-1-1",
-     "listId": "lista-1",
+     "candidateId": "c-6-1",
+     "listId": "lista-6",
      "role": "rector",
-     "nombre": "BUTLER BLACKER, JORGE GUSTAVO",
-     "cargo": "VICERECTOR DE INVESTIGACION",
+     "nombre": "ALVA DAVILA, FORTUNATO",
+     "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 11250.0
-    },
-    {
-     "candidateId": "c-1-2",
-     "listId": "lista-1",
-     "role": "vicerrector_academico",
-     "nombre": "CACHO CRUZ, ROCIO MARGARITA",
-     "cargo": "VICERECTOR ACADEMICO",
-     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 11250.0
+     "total": 9469.82
     },
     {
      "candidateId": "c-5-2",
      "listId": "lista-5",
      "role": "vicerrector_academico",
      "nombre": "GAMARRA CHINCHAY, HUGO ELISEO",
-     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
-     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 9519.82
-    },
-    {
-     "candidateId": "c-4-2",
-     "listId": "lista-4",
-     "role": "vicerrector_academico",
-     "nombre": "CÁCERES CÁRDENAS, FÉLIX VÍCTOR",
-     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
-     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 9369.82
-    },
-    {
-     "candidateId": "c-6-3",
-     "listId": "lista-6",
-     "role": "vicerrector_investigacion",
-     "nombre": "GUIMARAY HUERTA, HECTOR CARLOS",
-     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
-     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 9369.82
-    },
-    {
-     "candidateId": "c-9-2",
-     "listId": "lista-9",
-     "role": "vicerrector_academico",
-     "nombre": "GUTIERREZ PAUCAR, AGUSTIN ADALBERTO",
-     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
-     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 9369.82
-    },
-    {
-     "candidateId": "c-3-2",
-     "listId": "lista-3",
-     "role": "vicerrector_academico",
-     "nombre": "PAUYAC HUAMAN, JOSE ANIBAL",
      "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
      "total": 9369.82
@@ -275,13 +231,58 @@
      "nombre": "SANCHEZ ESPINOZA, JAVIER CONCEPCION",
      "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 9369.82
+     "total": 9219.82
+    },
+    {
+     "candidateId": "c-9-2",
+     "listId": "lista-9",
+     "role": "vicerrector_academico",
+     "nombre": "GUTIERREZ PAUCAR, AGUSTIN ADALBERTO",
+     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
+     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
+     "total": 9069.82
+    },
+    {
+     "candidateId": "c-1-2",
+     "listId": "lista-1",
+     "role": "vicerrector_academico",
+     "nombre": "CACHO CRUZ, ROCIO MARGARITA",
+     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
+     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
+     "total": 8869.82
+    },
+    {
+     "candidateId": "c-6-3",
+     "listId": "lista-6",
+     "role": "vicerrector_investigacion",
+     "nombre": "GUIMARAY HUERTA, HECTOR CARLOS",
+     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
+     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
+     "total": 8869.82
     },
     {
      "candidateId": "c-4-1",
      "listId": "lista-4",
      "role": "rector",
      "nombre": "HUMALA TASSO, ULISES",
+     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
+     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
+     "total": 8869.82
+    },
+    {
+     "candidateId": "c-5-3",
+     "listId": "lista-5",
+     "role": "vicerrector_investigacion",
+     "nombre": "LAZO JARA, ANTONIO NOLBERTO",
+     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
+     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
+     "total": 8869.82
+    },
+    {
+     "candidateId": "c-3-2",
+     "listId": "lista-3",
+     "role": "vicerrector_academico",
+     "nombre": "PAUYAC HUAMAN, JOSE ANIBAL",
      "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
      "total": 8869.82
@@ -302,30 +303,12 @@
      "nombre": "OSORIO CARRERA, CESAR JAVIER",
      "cargo": "PROFESOR PRINCIPAL A TIEMPO PARCIAL",
      "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 5934.91
-    },
-    {
-     "candidateId": "c-1-1",
-     "listId": "lista-1",
-     "role": "rector",
-     "nombre": "BUTLER BLACKER, JORGE GUSTAVO",
-     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
-     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 4434.91
-    },
-    {
-     "candidateId": "c-1-2",
-     "listId": "lista-1",
-     "role": "vicerrector_academico",
-     "nombre": "CACHO CRUZ, ROCIO MARGARITA",
-     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
-     "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-     "total": 4434.91
+     "total": 6734.91
     }
    ]
   },
-  "nota": "Solo docentes, funcionarios y personal administrativo: nunca estudiantes. Lista NOMINAL del PTE (rubro Personal) para la UNI, mes más reciente con datos: setiembre 2026 (2130 personas; regímenes CAS, Régimen 276, Régimen 728/OTROS). El TOTAL mensual incluye aguinaldo/gratificación y 'otros' (julio y diciembre traen aguinaldo, por eso la masa de esos meses sube). El bucket 'Régimen 728/OTROS' es la etiqueta del PTE: ahí publica a los docentes (Ley 30220), no es el DL 728 del agregado AIRHSP. El PTE puede no listar a todo el personal (el agregado AIRHSP registra 3243 plazas). El 'sueldo_promedio' AIRHSP es remuneración base por plaza; el promedio PTE es total de ingresos del mes (incluye otros ingresos y aguinaldo), no son comparables. Meses sin datos en el portal: [10, 11]. Regímenes consultados sin filas: PAC, FAG, PNUD, Altos Funcionarios, Ley Servir. No se inventaron personas ni sueldos.",
-  "generado": "2026-11-02T19:30:31+00:00",
+  "nota": "Solo docentes, funcionarios y personal administrativo: nunca estudiantes. Lista NOMINAL del PTE (rubro Personal) para la UNI, mes más reciente con datos: octubre 2026 (2143 personas; regímenes CAS, Régimen 276, Régimen 728/OTROS). El TOTAL mensual incluye aguinaldo/gratificación y 'otros' (julio y diciembre traen aguinaldo, por eso la masa de esos meses sube). El bucket 'Régimen 728/OTROS' es la etiqueta del PTE: ahí publica a los docentes (Ley 30220), no es el DL 728 del agregado AIRHSP. El PTE puede no listar a todo el personal (el agregado AIRHSP registra 3243 plazas). El 'sueldo_promedio' AIRHSP es remuneración base por plaza; el promedio PTE es total de ingresos del mes (incluye otros ingresos y aguinaldo), no son comparables. Meses sin datos en el portal: [11, 12]. Regímenes consultados sin filas: PAC, FAG, PNUD, Altos Funcionarios, Ley Servir. No se inventaron personas ni sueldos.",
+  "generado": "2026-12-03T11:31:28+00:00",
   "meses_archivos": [
    "planilla-meses/2026-01.json",
    "planilla-meses/2026-02.json",
@@ -335,34 +318,35 @@
    "planilla-meses/2026-06.json",
    "planilla-meses/2026-07.json",
    "planilla-meses/2026-08.json",
-   "planilla-meses/2026-09.json"
+   "planilla-meses/2026-09.json",
+   "planilla-meses/2026-10.json"
   ]
  },
  "resumen": {
   "por_regimen_nominal": [
    {
     "nombre": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-    "n": 1297,
-    "total_mes": 8478342.37,
-    "prom": 6634.07,
+    "n": 1311,
+    "total_mes": 8540213.65,
+    "prom": 6625.46,
     "mediana": 5820.5,
     "max": 25000.0
    },
    {
     "nombre": "CAS (D.Leg. 1057)",
-    "n": 593,
-    "total_mes": 1448880.72,
-    "prom": 2480.96,
+    "n": 592,
+    "total_mes": 1428713.12,
+    "prom": 2459.06,
     "mediana": 1864.19,
-    "max": 21270.95
+    "max": 13864.19
    },
    {
     "nombre": "D.Leg. 276 (nombrados)",
     "n": 240,
-    "total_mes": 726394.6,
-    "prom": 3091.04,
-    "mediana": 2447.39,
-    "max": 13359.9
+    "total_mes": 762766.12,
+    "prom": 3259.68,
+    "mediana": 2573.67,
+    "max": 13660.69
    }
   ],
   "por_regimen_airhsp": [
@@ -400,7 +384,7 @@
   "por_categoria": [
    {
     "nombre": "docente",
-    "n": 1282
+    "n": 1299
    },
    {
     "nombre": "administrativo",
@@ -408,291 +392,291 @@
    },
    {
     "nombre": "funcionario",
-    "n": 120
+    "n": 116
    }
   ],
   "top_cargos": [
    {
     "cargo": "DOCENTE UNIVERSITARIO",
-    "n": 297,
-    "prom": 4321.16,
-    "total_mes": 1283383.92
+    "n": 316,
+    "prom": 4105.06,
+    "total_mes": 1297198.41
    },
    {
     "cargo": "PROFESOR AUXILIAR A TIEMPO COMPLETO",
-    "n": 266,
-    "prom": 7438.91,
-    "total_mes": 1978749.43
+    "n": 264,
+    "prom": 7398.61,
+    "total_mes": 1953234.11
    },
    {
     "cargo": "PROFESOR AUXILIAR A TIEMPO PARCIAL",
     "n": 187,
-    "prom": 2310.9,
-    "total_mes": 432137.43
+    "prom": 2552.13,
+    "total_mes": 477247.99
    },
    {
     "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
-    "n": 178,
-    "prom": 11001.89,
-    "total_mes": 1958337.27
+    "n": 180,
+    "prom": 11056.15,
+    "total_mes": 1990107.78
    },
    {
     "cargo": "PROFESOR ASOCIADO A TIEMPO COMPLETO",
     "n": 159,
-    "prom": 7819.12,
-    "total_mes": 1243240.73
+    "prom": 7893.25,
+    "total_mes": 1255026.82
    },
    {
     "cargo": "TÉCNICO ADMINISTRATIVO I",
     "n": 108,
-    "prom": 2456.91,
-    "total_mes": 265346.31
+    "prom": 2549.37,
+    "total_mes": 275331.66
    },
    {
     "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
-    "n": 60,
-    "prom": 11852.05,
-    "total_mes": 711122.82
+    "n": 59,
+    "prom": 11715.75,
+    "total_mes": 691229.16
    },
    {
     "cargo": "PROFESOR ASOCIADO A TIEMPO PARCIAL",
     "n": 41,
-    "prom": 2823.88,
-    "total_mes": 115779.27
+    "prom": 2798.1,
+    "total_mes": 114721.9
    },
    {
     "cargo": "TÉCNICO ADMINISTRATIVO III",
     "n": 37,
-    "prom": 2528.08,
-    "total_mes": 93538.9
+    "prom": 2642.0,
+    "total_mes": 97754.14
    },
    {
     "cargo": "JEFE ADMINISTRATIVO I",
     "n": 35,
-    "prom": 3227.82,
-    "total_mes": 112973.76
+    "prom": 3225.79,
+    "total_mes": 112902.79
    },
    {
     "cargo": "OPERADOR EN MANTENIMIENTO Y LIMPIEZA",
     "n": 34,
-    "prom": 2629.78,
-    "total_mes": 89412.46
+    "prom": 2632.18,
+    "total_mes": 89494.28
    },
    {
     "cargo": "PROFESOR ASOCIADO A DEDICACION EXCLUSIVA",
     "n": 34,
-    "prom": 7685.97,
-    "total_mes": 261322.86
+    "prom": 7897.95,
+    "total_mes": 268530.25
    },
    {
     "cargo": "TÉCNICO ADMINISTRATIVO II",
     "n": 32,
-    "prom": 1910.74,
-    "total_mes": 61143.59
+    "prom": 2222.65,
+    "total_mes": 71124.73
    },
    {
     "cargo": "PROFESOR PRINCIPAL A TIEMPO PARCIAL",
     "n": 31,
-    "prom": 4182.39,
-    "total_mes": 129654.15
+    "prom": 4381.92,
+    "total_mes": 135839.63
    },
    {
     "cargo": "DIRECTOR I",
     "n": 28,
-    "prom": 3000.74,
-    "total_mes": 84020.72
+    "prom": 3371.8,
+    "total_mes": 94410.31
    },
    {
     "cargo": "SEGURIDAD Y VIGILANCIA I",
     "n": 27,
-    "prom": 1746.78,
-    "total_mes": 47163.13
+    "prom": 1750.89,
+    "total_mes": 47274.07
    },
    {
     "cargo": "TRABAJADOR DE SERVICIOS I",
     "n": 24,
-    "prom": 1600.56,
-    "total_mes": 38413.42
+    "prom": 1694.31,
+    "total_mes": 40663.43
    },
    {
     "cargo": "SECRETARIA/O",
     "n": 19,
-    "prom": 2206.19,
-    "total_mes": 41917.61
+    "prom": 2208.81,
+    "total_mes": 41967.42
    },
    {
     "cargo": "SUB DIRECTOR",
     "n": 18,
-    "prom": 2848.37,
-    "total_mes": 51270.69
+    "prom": 2764.41,
+    "total_mes": 49759.47
    },
    {
     "cargo": "TÉCNICO ADMINISTRATIVO/A",
     "n": 18,
-    "prom": 2694.19,
-    "total_mes": 48495.42
+    "prom": 2691.42,
+    "total_mes": 48445.61
    }
   ],
   "por_dependencia": [
    {
     "dependencia": "FACULTAD DE INGENIERIA CIVIL",
-    "n": 227,
-    "total_mes": 1464944.22,
-    "prom": 6453.5
+    "n": 235,
+    "total_mes": 1461337.54,
+    "prom": 6218.46
    },
    {
     "dependencia": "FACULTAD DE CIENCIAS",
     "n": 186,
-    "total_mes": 1241816.29,
-    "prom": 6676.43
+    "total_mes": 1216935.12,
+    "prom": 6542.66
    },
    {
     "dependencia": "FACULTAD DE INGENIERIA MECANICA",
     "n": 224,
-    "total_mes": 1202801.52,
-    "prom": 5369.65
-   },
-   {
-    "dependencia": "FACULTAD DE INGENIERIA DE INDUSTRIAL Y DE SISTEMAS",
-    "n": 160,
-    "total_mes": 834961.58,
-    "prom": 5218.51
+    "total_mes": 1190278.04,
+    "prom": 5313.74
    },
    {
     "dependencia": "FACULTAD DE ARQUITECTURA, URBANISMO Y ARTES",
-    "n": 155,
-    "total_mes": 796086.22,
-    "prom": 5136.04
-   },
-   {
-    "dependencia": "FACULTAD DE INGENIERIA ELECTRICA Y ELECTRONICA",
-    "n": 141,
-    "total_mes": 792434.96,
-    "prom": 5620.11
-   },
-   {
-    "dependencia": "FACULTAD DE INGENIERIA ECONOMICA, ESTADISTICA Y CIENCIAS SOCIALES",
-    "n": 138,
-    "total_mes": 755986.16,
-    "prom": 5478.16
+    "n": 158,
+    "total_mes": 821076.05,
+    "prom": 5196.68
    },
    {
     "dependencia": "FACULTAD DE INGENIERIA GEOLOGICA, MINERA Y METALURGICA",
     "n": 145,
-    "total_mes": 718813.35,
-    "prom": 4957.33
+    "total_mes": 815136.98,
+    "prom": 5621.63
+   },
+   {
+    "dependencia": "FACULTAD DE INGENIERIA ELECTRICA Y ELECTRONICA",
+    "n": 140,
+    "total_mes": 811026.61,
+    "prom": 5793.05
+   },
+   {
+    "dependencia": "FACULTAD DE INGENIERIA DE INDUSTRIAL Y DE SISTEMAS",
+    "n": 160,
+    "total_mes": 805984.01,
+    "prom": 5037.4
+   },
+   {
+    "dependencia": "FACULTAD DE INGENIERIA ECONOMICA, ESTADISTICA Y CIENCIAS SOCIALES",
+    "n": 137,
+    "total_mes": 755570.9,
+    "prom": 5515.12
    },
    {
     "dependencia": "FACULTAD DE INGENIERIA QUIMICA Y TEXTIL",
-    "n": 116,
-    "total_mes": 616589.49,
-    "prom": 5315.43
+    "n": 115,
+    "total_mes": 605502.44,
+    "prom": 5265.24
    },
    {
     "dependencia": "FACULTAD DE INGENIERIA AMBIENTAL",
-    "n": 116,
-    "total_mes": 556964.77,
-    "prom": 4801.42
+    "n": 125,
+    "total_mes": 595750.86,
+    "prom": 4766.01
    },
    {
     "dependencia": "UNIDAD DE SERVICIOS GENERALES",
     "n": 173,
-    "total_mes": 396605.54,
-    "prom": 2292.52
+    "total_mes": 397805.32,
+    "prom": 2299.45
    },
    {
     "dependencia": "FACULTAD DE INGENIERIA DE PETROLEO,GAS NATURAL Y PETROQUIMICA",
-    "n": 77,
-    "total_mes": 393838.48,
-    "prom": 5114.79
+    "n": 76,
+    "total_mes": 384304.85,
+    "prom": 5056.64
    },
    {
     "dependencia": "DIRECCION DE BIENESTAR UNIVERSITARIO",
-    "n": 42,
-    "total_mes": 123722.51,
-    "prom": 2945.77
+    "n": 41,
+    "total_mes": 103379.26,
+    "prom": 2521.45
    },
    {
     "dependencia": "UNIDAD DE RECURSOS HUMANOS",
     "n": 25,
-    "total_mes": 81487.87,
-    "prom": 3259.51
-   },
-   {
-    "dependencia": "UNIDAD DE TESORERIA Y CONTABILIDAD",
-    "n": 19,
-    "total_mes": 65921.23,
-    "prom": 3469.54
+    "total_mes": 83974.18,
+    "prom": 3358.97
    },
    {
     "dependencia": "UNIDAD DE ABASTECIMIENTO",
     "n": 23,
-    "total_mes": 65411.48,
-    "prom": 2843.98
+    "total_mes": 69475.11,
+    "prom": 3020.66
+   },
+   {
+    "dependencia": "UNIDAD DE TESORERIA Y CONTABILIDAD",
+    "n": 19,
+    "total_mes": 67965.76,
+    "prom": 3577.15
    },
    {
     "dependencia": "OFICINA DE PLANEAMIENTO Y PRESUPUESTO",
     "n": 12,
-    "total_mes": 54963.58,
-    "prom": 4580.3
+    "total_mes": 58526.05,
+    "prom": 4877.17
    },
    {
     "dependencia": "OFICINA DE TECNOLOGIAS DE LA INFORMACION",
     "n": 13,
-    "total_mes": 35360.36,
-    "prom": 2720.03
+    "total_mes": 41720.36,
+    "prom": 3209.26
    },
    {
     "dependencia": "SECRETARIA GENERAL",
     "n": 9,
-    "total_mes": 34392.6,
-    "prom": 3821.4
-   },
-   {
-    "dependencia": "UNIDAD DE CENTRO MEDICO",
-    "n": 10,
-    "total_mes": 31028.94,
-    "prom": 3102.89
+    "total_mes": 35240.05,
+    "prom": 3915.56
    },
    {
     "dependencia": "UNIDAD DE CENTRO DE DISCIPLINAS DEPORTIVAS",
     "n": 12,
-    "total_mes": 30677.57,
-    "prom": 2556.46
-   },
-   {
-    "dependencia": "DIRECCION DE BIBLIOTECA CENTRAL",
-    "n": 13,
-    "total_mes": 30409.24,
-    "prom": 2339.17
-   },
-   {
-    "dependencia": "VICERECTORADO DE INVESTIGACION",
-    "n": 4,
-    "total_mes": 30263.26,
-    "prom": 7565.81
+    "total_mes": 32698.97,
+    "prom": 2724.91
    },
    {
     "dependencia": "RECTORADO",
     "n": 5,
-    "total_mes": 30026.07,
-    "prom": 6005.21
+    "total_mes": 30776.63,
+    "prom": 6155.33
+   },
+   {
+    "dependencia": "VICERECTORADO DE INVESTIGACION",
+    "n": 3,
+    "total_mes": 30263.26,
+    "prom": 10087.75
+   },
+   {
+    "dependencia": "DIRECCION DE BIBLIOTECA CENTRAL",
+    "n": 13,
+    "total_mes": 29795.71,
+    "prom": 2291.98
    },
    {
     "dependencia": "UNIDAD DE LABORATORIO NACIONAL DE HIDRAULICA",
     "n": 10,
-    "total_mes": 27178.62,
-    "prom": 2717.86
+    "total_mes": 27128.81,
+    "prom": 2712.88
+   },
+   {
+    "dependencia": "VICERECTORADO ACADEMICO",
+    "n": 3,
+    "total_mes": 26228.38,
+    "prom": 8742.79
    }
   ],
   "remun": {
-   "n": 2097,
-   "prom": 5080.41,
-   "mediana": 3364.19,
+   "n": 2104,
+   "prom": 5100.61,
+   "mediana": 3380.2,
    "min": 473.58,
    "max": 25000.0,
-   "n_cero": 33,
-   "nota": "Estadísticos sobre TOTAL INGRESOS (S/) del mes setiembre 2026, todos los regímenes nominales del PTE, excluyendo 33 registros con total 0."
+   "n_cero": 39,
+   "nota": "Estadísticos sobre TOTAL INGRESOS (S/) del mes octubre 2026, todos los regímenes nominales del PTE, excluyendo 39 registros con total 0."
   }
  },
  "serie_mensual": [
@@ -884,6 +868,27 @@
    "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
    "n": 1297,
    "masa_total": 8478342.37
+  },
+  {
+   "anio": 2026,
+   "mes": 10,
+   "regimen": "CAS (D.Leg. 1057)",
+   "n": 592,
+   "masa_total": 1428713.12
+  },
+  {
+   "anio": 2026,
+   "mes": 10,
+   "regimen": "D.Leg. 276 (nombrados)",
+   "n": 240,
+   "masa_total": 762766.12
+  },
+  {
+   "anio": 2026,
+   "mes": 10,
+   "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
+   "n": 1311,
+   "masa_total": 8540213.65
   }
  ],
  "top_ingresos": [
@@ -894,20 +899,26 @@
    "total": 25000.0
   },
   {
-   "nombre": "KERRIGAN LEON, SANTIAGO MANUEL",
-   "cargo": "JEFE DE LA OFICINA CENTRAL DE BIENESTAR UNIVERSITARIO",
-   "regimen": "CAS (D.Leg. 1057)",
-   "total": 21270.95
-  },
-  {
-   "nombre": "HUARI CAMA, EDUARDO DIONISIO",
-   "cargo": "PROFESOR AUXILIAR A TIEMPO COMPLETO",
+   "nombre": "MATIAS LEON, JOSE CARLOS",
+   "cargo": "VICERECTOR ACADEMICO",
    "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-   "total": 17254.42
+   "total": 22500.0
   },
   {
-   "nombre": "ALVA HURTADO, JORGE ELIAS DOMINGO",
-   "cargo": "PROFESOR PRINCIPAL A DEDICACION EXCLUSIVA",
+   "nombre": "REATEGUI ROMERO, WARREN",
+   "cargo": "VICERECTOR DE INVESTIGACION",
+   "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
+   "total": 22500.0
+  },
+  {
+   "nombre": "BUTLER BLACKER, JORGE GUSTAVO",
+   "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
+   "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
+   "total": 19701.98
+  },
+  {
+   "nombre": "AGUILAR BARDALES, ZENON",
+   "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
    "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
    "total": 15600.0
   },
@@ -924,20 +935,14 @@
    "total": 15600.0
   },
   {
-   "nombre": "AYALA LIMAYLLA, CHRISTIAN SAEL",
-   "cargo": "PROFESOR AUXILIAR A TIEMPO COMPLETO",
-   "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
-   "total": 15600.0
-  },
-  {
    "nombre": "BAENA MONCADA, ANGELICA MARIA",
    "cargo": "PROFESOR ASOCIADO A TIEMPO COMPLETO",
    "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
    "total": 15600.0
   },
   {
-   "nombre": "BASUALDO MONTES, SABINO POMPEYO",
-   "cargo": "PROFESOR AUXILIAR A TIEMPO COMPLETO",
+   "nombre": "BAUTISTA RIOS, JUAN PABLO",
+   "cargo": "PROFESOR PRINCIPAL A TIEMPO COMPLETO",
    "regimen": "Régimen 728 / otros (donde el PTE lista a los docentes)",
    "total": 15600.0
   },
@@ -948,10 +953,10 @@
    "total": 15600.0
   }
  ],
- "n_registros": 2130,
+ "n_registros": 2143,
  "docentes_pte": {
-  "n": 1282,
-  "total": 8263302.73,
-  "otros": 2454779.89
+  "n": 1299,
+  "total": 8329813.65,
+  "otros": 2401904.75
  }
 }
